@@ -1,0 +1,16 @@
+# 虚拟存储器页面置换算法演示系统
+# Python依赖包
+
+# 本项目使用Python标准库，无需额外安装第三方包
+# tkinter - GUI界面（Python标准库）
+# random - 随机数生成（Python标准库）
+
+# 如果您的Python环境缺少tkinter，请根据系统安装：
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# CentOS/RHEL: sudo yum install python3-tkinter
+# macOS: tkinter通常已包含在Python安装中
+# Windows: tkinter通常已包含在Python安装中
+
+# 打包工具（可选，仅用于打包可执行文件）
+pyinstaller>=5.0.0
+
